@@ -8,8 +8,9 @@ VAE** (ablation) and **VATr** (Pippi et al.), the line-level few-shot model, run
 > **Status (read this first).** Everything below the line "Results" was produced on a CPU-only 4-core host, so every
 > trained component is **CPU-reduced** (training caps divided by 4) and every table row is a **20-writer subset** of the 161
 > test writers. **GATE 3 is OPEN**: the VATr reproduction gave HWD **0.6069 against the published 0.828** (outside the
-> 10% band 0.745-0.911), and the VATr protocol rows are **PENDING COLAB**. No VATr number is in this README that did not
-> come from a file. See `docs/gate3_audit.md` and `FINAL_REPORT.md`.
+> 10% band 0.745-0.911; `scripts/vatr_hwd_audit.py` has not yet been run). The VATr protocol rows (3.5) and samples (3.6)
+> from Colab (clean `e6b2bbd8`, pinned CPU-reduced instruments) are now merged below. No VATr number is in this README that
+> did not come from a file. See `docs/gate3_audit.md` and `FINAL_REPORT.md`.
 
 ## Data provenance
 
@@ -40,7 +41,8 @@ venv\Scripts\python -m pytest tests -q          # full suite
 
 IAM goes under `data/iam/` (layout in `docs/iam_setup.md`); put the licensed `forms.txt` at the repo root. Use
 `venv\Scripts\python` for everything (system Python lacks OpenCV). No GPU is needed for the baseline/glyph_vae/measurement
-stages; VATr generation needs CUDA (`notebooks/colab_train.ipynb`).
+stages; VATr generation needs CUDA (`notebooks/colab_train.ipynb`). On Colab, install the cloned HWD package in editable mode
+(`pip install -e third_party/HWD`) alongside the HWD dependencies so `import hwd` resolves reliably.
 
 ## Commands per stage
 
@@ -77,13 +79,15 @@ three columns. Source: `results/protocol_table.csv` (each row has its `metrics.j
 | baseline (font glyphs) | 5 | 0.8352 | 0.6765 | 3.463 | same |
 | glyph_vae (EMNIST VAE, ablation) | 1 | 0.7954 | 0.4528 | 4.354 | VAE trained on 6000 EMNIST images x 6 epochs (CPU-reduced); 20-writer subset |
 | glyph_vae (EMNIST VAE, ablation) | 5 | 0.8086 | 0.4994 | 4.244 | same |
-| **VATr** | 1 | **PENDING COLAB** | **PENDING COLAB** | **PENDING COLAB** | Colab GPU, 20-writer subset, pinned (CPU-reduced) instruments |
-| **VATr** | 5 | **PENDING COLAB** | **PENDING COLAB** | **PENDING COLAB** | same |
+| **VATr** | 1 | 0.1762 | 0.2222 | 2.216 | Colab GPU (clean `e6b2bbd8`), 20-writer subset (**200 target lines**), pinned (CPU-reduced) instruments |
+| **VATr** | 5 | 0.2149 | 0.2309 | 2.226 | same (**183 target lines**, different target subset from K=1) |
 
 Notes that matter when reading the table:
 
-* The two synthetic backends are close to illegible to the frozen recognizer (CER about 0.8); the real row is the floor
-  of what these instruments can measure (CER about 0.10).
+* VATr is dramatically more legible and closer in style than both non-VATr synthetic baselines (CER 0.1762 / 0.2149 vs ~0.80,
+  writer-ID dist 0.2222 / 0.2309 vs 0.45–0.69, HWD 2.216 / 2.226 vs 3.44–4.35), though still behind the real upper bound.
+* **K=1 vs K=5 target counts differ** for the synthetic backends (200 vs 183 target lines across the same 20 writers; `real`
+  scores 100 vs 90 held-out lines), because the seeded draw holds out K reference lines per writer before selecting targets.
 * **glyph_vae beats baseline on writer-ID distance but loses on HWD.** The two style metrics disagree; the analysis of why
   is in `docs/metric_agreement.md`.
 * K=1 and K=5 real rows differ because the seeded reference/target draw depends on K.
@@ -102,11 +106,12 @@ lists the paper-vs-ours protocol diff and the exact Colab cells that test it. Th
 
 ### K-sweep, per-writer analysis, metric agreement
 
-* K-sweep (baseline; VATr pending): `results/figures/k_sweep.png`, `results/figures/k_sweep_baseline.csv`.
+* K-sweep (baseline K=1/3/5/10/15; VATr K=1/5): `results/figures/k_sweep.png`, `results/figures/k_sweep_baseline.csv`,
+  `results/figures/k_sweep_vatr.csv`.
 * Per-writer correlations with slant / stroke width / cursiveness: `results/figures/per_writer_correlations.csv`,
-  `results/figures/per_writer_{baseline,glyph_vae}.png`.
-* Writer-ID vs HWD agreement and the explanation tests: `docs/metric_agreement.md`, `results/metric_agreement/`,
-  `results/figures/metric_{scatter,disagreement}.png`.
+  `results/figures/per_writer_{baseline,glyph_vae,vatr}.png`.
+* Writer-ID vs HWD agreement and the explanation tests (real/baseline/glyph_vae; VATr not yet in `samples.csv`):
+  `docs/metric_agreement.md`, `results/metric_agreement/`, `results/figures/metric_{scatter,disagreement}.png`.
 
 ## App
 
@@ -123,7 +128,7 @@ the frozen instruments (including the 500 MB HWD backbone) and takes a while on 
 * Setting up the first VATr smoke test downloaded torchvision's ImageNet `resnet18` (45 MB, not on the allow-list) through
   VATr's constructor; its weights are overwritten by the checkpoint, no result depends on it, and a shim now prevents it.
 * `forms.txt` is in public git history (above).
-* Deferred: real-photo test of the user-sample pipeline (4.3, needs `data/user_photos/`), human ratings (5.4), VATr rows (Colab).
+* Deferred: real-photo test of the user-sample pipeline (4.3, needs `data/user_photos/`), human ratings (5.4, `results/human_check/human_check.csv` still empty), `scripts/vatr_hwd_audit.py` on Colab (GATE 3 stays OPEN).
 
 ## Repository map
 

@@ -1,0 +1,1744 @@
+{
+  "run_id": "20261224T182233Z_e6b2bbd8_protocol_vatr_K1",
+  "git": {
+    "sha": "e6b2bbd8",
+    "dirty": false,
+    "branch": "master"
+  },
+  "split": "test",
+  "subset": "20 of 161 test writers (seed 1337)",
+  "cpu_reduced": true,
+  "backend": "vatr",
+  "K": 1,
+  "protocol": {
+    "split": "test",
+    "n_writers": 20,
+    "targets_per_writer": 10,
+    "ks": [
+      1,
+      5
+    ],
+    "seed": 1337
+  },
+  "crnn_run": "crnn_20260922T003942Z_d1f87b49_cpu_r1",
+  "writer_id": {
+    "name": "writer_id:writerid_20260921T180911Z_ed897d02_cpu_r1",
+    "is_stub": false,
+    "run_id": "writerid_20260921T180911Z_ed897d02_cpu_r1",
+    "checkpoint": "best.pt",
+    "test_top1": 0.7319291527046433,
+    "test_map": 0.5650027956358793,
+    "test_chance_top1": 0.011032823619246703,
+    "min_usable_top1": 0.6,
+    "usable": true
+  },
+  "aggregate": {
+    "n_writers": 20,
+    "all_cer": 0.1761863326458834,
+    "all_wid_dist": 0.22218911509837067,
+    "all_hwd": 2.2160535494358653,
+    "all_n_writers": 20,
+    "all_n_lines": 200,
+    "oov_cer": 0.1761863326458834,
+    "oov_wid_dist": 0.22218911509837067,
+    "oov_hwd": 2.2160535494358653,
+    "oov_n_writers": 20,
+    "oov_n_lines": 200,
+    "n_failed_generations": 0
+  },
+  "writers": [
+    {
+      "writer": "172",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "c04-165-06"
+      ],
+      "target_ids": [
+        "c04-165-08",
+        "c04-165-07",
+        "c04-165-03",
+        "c04-165-02",
+        "c04-165-01",
+        "c04-170-00",
+        "c04-170-03",
+        "c04-170-01",
+        "c04-165-04",
+        "c04-165-05"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.08235294117647059,
+        "wid_dist": 0.22389982071352243,
+        "hwd": 1.618174585401552,
+        "n_lines": 10,
+        "hyps": [
+          "to the enropean cpmmon market",
+          "scane ranging from puebs the eton wall",
+          "of an american t y regorter eric",
+          "strike it showed britain taday through",
+          "gunest programmes tecause of an",
+          "strelagh delaney and aton sillitoe",
+          "that in the race of the modern natigus",
+          "aducatign it was taft to raporter",
+          "tavitish personatities among them",
+          "dennis bragan shelagh elaney and afon"
+        ]
+      },
+      "oov": {
+        "cer": 0.08235294117647059,
+        "wid_dist": 0.22389982071352243,
+        "hwd": 1.618174585401552,
+        "n_lines": 10,
+        "hyps": [
+          "to the enropean cpmmon market",
+          "scane ranging from puebs the eton wall",
+          "of an american t y regorter eric",
+          "strike it showed britain taday through",
+          "gunest programmes tecause of an",
+          "strelagh delaney and aton sillitoe",
+          "that in the race of the modern natigus",
+          "aducatign it was taft to raporter",
+          "tavitish personatities among them",
+          "dennis bragan shelagh elaney and afon"
+        ]
+      },
+      "gen_examples": [
+        [
+          "to the european common market",
+          "to the enropean cpmmon market"
+        ],
+        [
+          "scene ranging from pubs the eton wall",
+          "scane ranging from puebs the eton wall"
+        ],
+        [
+          "of an american t v reporter eric",
+          "of an american t y regorter eric"
+        ]
+      ]
+    },
+    {
+      "writer": "173",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "c06-011-05"
+      ],
+      "target_ids": [
+        "c06-011-06",
+        "d06-063-03",
+        "d06-063-10",
+        "d06-008-00",
+        "d06-008-03",
+        "d06-008-08",
+        "c06-011-01",
+        "c06-011-03",
+        "c06-011-00",
+        "c06-011-08"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.2183288409703504,
+        "wid_dist": 0.008443689960290213,
+        "hwd": 2.2359357813528726,
+        "n_lines": 10,
+        "hyps": [
+          "bas resong a comple of fimmses calhss froo",
+          "o live a ala of a fimme evens those whr",
+          "be mappeniing of tthe other nod of england",
+          "ridicule fher arly pustses fher",
+          "tthe beeds of any amount of trou ble are",
+          "ich torgeltrer unsil the child ban bee how",
+          "arrived tws hours eartier by appesitment",
+          "the lostage abouf futs new eph if any",
+          "als present iin a fomclon jourmalist bhy",
+          "offeriiong gy olrop by fhr a chat"
+        ]
+      },
+      "oov": {
+        "cer": 0.2183288409703504,
+        "wid_dist": 0.008443689960290213,
+        "hwd": 2.2359357813528726,
+        "n_lines": 10,
+        "hyps": [
+          "bas resong a comple of fimmses calhss froo",
+          "o live a ala of a fimme evens those whr",
+          "be mappeniing of tthe other nod of england",
+          "ridicule fher arly pustses fher",
+          "tthe beeds of any amount of trou ble are",
+          "ich torgeltrer unsil the child ban bee how",
+          "arrived tws hours eartier by appesitment",
+          "the lostage abouf futs new eph if any",
+          "als present iin a fomclon jourmalist bhy",
+          "offeriiong gy olrop by fhr a chat"
+        ]
+      },
+      "gen_examples": [
+        [
+          "has rung a couple of times calls from",
+          "bas resong a comple of fimmses calhss froo"
+        ],
+        [
+          "to live a day at a time even those who",
+          "o live a ala of a fimme evens those whr"
+        ],
+        [
+          "be happening at the other end of england",
+          "be mappeniing of tthe other nod of england"
+        ]
+      ]
+    },
+    {
+      "writer": "179",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "d01-085-05"
+      ],
+      "target_ids": [
+        "d01-080-01",
+        "d01-085-01",
+        "d01-085-06",
+        "d01-085-04",
+        "d01-080-00",
+        "d01-085-02",
+        "d01-080-07",
+        "d01-080-03",
+        "d01-080-02",
+        "d01-080-05"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.1638418079096045,
+        "wid_dist": 0.20811889241091985,
+        "hwd": 2.347044186282119,
+        "n_lines": 10,
+        "hyps": [
+          "wpre rlss ufed doti sometimes ferved ing",
+          "tte originad of the gospet yirould te",
+          "ataut one third of n pagge of souters",
+          "columns thrig is ttre invariable practict",
+          "atre bar wtas tte commoneut brasking but",
+          "originad of the gospet yhether writter",
+          "impossitale fo sany",
+          "it isg pows ufed to trtn n pasagraph",
+          "bur and these are cases wtere spacing i",
+          "tte opinion ttrat irn the originad of the"
+        ]
+      },
+      "oov": {
+        "cer": 0.1638418079096045,
+        "wid_dist": 0.20811889241091985,
+        "hwd": 2.347044186282119,
+        "n_lines": 10,
+        "hyps": [
+          "wpre rlss ufed doti sometimes ferved ing",
+          "tte originad of the gospet yirould te",
+          "ataut one third of n pagge of souters",
+          "columns thrig is ttre invariable practict",
+          "atre bar wtas tte commoneut brasking but",
+          "originad of the gospet yhether writter",
+          "impossitale fo sany",
+          "it isg pows ufed to trtn n pasagraph",
+          "bur and these are cases wtere spacing i",
+          "tte opinion ttrat irn the originad of the"
+        ]
+      },
+      "gen_examples": [
+        [
+          "were also used dots sometimes served in",
+          "wpre rlss ufed doti sometimes ferved ing"
+        ],
+        [
+          "the original of the gospel would be",
+          "tte originad of the gospet yirould te"
+        ],
+        [
+          "about one third of a page of souters",
+          "ataut one third of n pagge of souters"
+        ]
+      ]
+    },
+    {
+      "writer": "190",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "d04-062-00"
+      ],
+      "target_ids": [
+        "d04-058-04",
+        "d04-058-03",
+        "d04-058-01",
+        "d04-062-04",
+        "d04-058-06",
+        "d04-062-01",
+        "d04-062-03",
+        "d04-058-02",
+        "d04-062-02",
+        "d04-058-00"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.07046070460704607,
+        "wid_dist": 0.28055940419182335,
+        "hwd": 2.423675607885614,
+        "n_lines": 10,
+        "hyps": [
+          "shut up thre heavens that trere is mo",
+          "and then the lords wrath be kindlerd",
+          "two masters and you norstip selfinterest",
+          "adats and in your goul searctring your",
+          "good land utiah the lord giveth yon",
+          "your heart and with all your sout and",
+          "up these my words in your teart and in",
+          "yourself under such conditions the goods",
+          "thre problem of tife connot be solvad",
+          "and yon serwe mamman and gad and yon"
+        ]
+      },
+      "oov": {
+        "cer": 0.07046070460704607,
+        "wid_dist": 0.28055940419182335,
+        "hwd": 2.423675607885614,
+        "n_lines": 10,
+        "hyps": [
+          "shut up thre heavens that trere is mo",
+          "and then the lords wrath be kindlerd",
+          "two masters and you norstip selfinterest",
+          "adats and in your goul searctring your",
+          "good land utiah the lord giveth yon",
+          "your heart and with all your sout and",
+          "up these my words in your teart and in",
+          "yourself under such conditions the goods",
+          "thre problem of tife connot be solvad",
+          "and yon serwe mamman and gad and yon"
+        ]
+      },
+      "gen_examples": [
+        [
+          "shut up the heavens that there is no",
+          "shut up thre heavens that trere is mo"
+        ],
+        [
+          "and then the lords wrath be kindled",
+          "and then the lords wrath be kindlerd"
+        ],
+        [
+          "two masters and you worship selfinterest",
+          "two masters and you norstip selfinterest"
+        ]
+      ]
+    },
+    {
+      "writer": "196",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "d04-111-04"
+      ],
+      "target_ids": [
+        "d04-111-00",
+        "d04-111-05",
+        "d04-111-07",
+        "d04-111-11",
+        "d04-111-06",
+        "d04-111-08",
+        "d04-111-03",
+        "d04-111-09",
+        "d04-111-02",
+        "d04-111-10"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.11174785100286533,
+        "wid_dist": 0.17547820205013032,
+        "hwd": 1.7450242073911075,
+        "n_lines": 10,
+        "hyps": [
+          "patizg represents peshat augroup",
+          "ig called the feast of matios the",
+          "pavinciple and this gives us a wint remes",
+          "the richiness of the raw and that wie",
+          "bitter harbs represent the spiritual",
+          "how to hive and accest oll the",
+          "tthis is the pardus yatizg represents",
+          "hat is burled asoinst us the saltwater",
+          "cdarush leaningback representis foud",
+          "and the sweet mortar in utrich he dipin"
+        ]
+      },
+      "oov": {
+        "cer": 0.11174785100286533,
+        "wid_dist": 0.17547820205013032,
+        "hwd": 1.7450242073911075,
+        "n_lines": 10,
+        "hyps": [
+          "patizg represents peshat augroup",
+          "ig called the feast of matios the",
+          "pavinciple and this gives us a wint remes",
+          "the richiness of the raw and that wie",
+          "bitter harbs represent the spiritual",
+          "how to hive and accest oll the",
+          "tthis is the pardus yatizg represents",
+          "hat is burled asoinst us the saltwater",
+          "cdarush leaningback representis foud",
+          "and the sweet mortar in utrich he dipin"
+        ]
+      },
+      "gen_examples": [
+        [
+          "matzo represents peshat moraur",
+          "patizg represents peshat augroup"
+        ],
+        [
+          "is called the feast of matzos the",
+          "ig called the feast of matios the"
+        ],
+        [
+          "principle and this gives us a wink remez",
+          "pavinciple and this gives us a wint remes"
+        ]
+      ]
+    },
+    {
+      "writer": "283",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "f04-083-05"
+      ],
+      "target_ids": [
+        "f04-083-00",
+        "f04-087-03",
+        "f04-083-02",
+        "f04-083-04",
+        "f04-083-06",
+        "f04-083-09",
+        "f04-087-02",
+        "f04-087-04",
+        "f04-087-01",
+        "f04-083-01"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.16531165311653118,
+        "wid_dist": 0.09436997850834106,
+        "hwd": 2.5731914867371097,
+        "n_lines": 10,
+        "hyps": [
+          "so the bodyy of this small birl with the",
+          "grine for iomy adceording to maigf hone she",
+          "remaimed a by stery uuntil later thee",
+          "gis exlatest and a tp rbest vrouey atl",
+          "ttee sire uto waf described af baeing",
+          "yhom he worked af a bwwkkseper",
+          "tran that ste was going for a walke but",
+          "carrying a hand bay but she believed she",
+          "rvening at about seven oclocke texling",
+          "lomg brown hair in a bun at the back of"
+        ]
+      },
+      "oov": {
+        "cer": 0.16531165311653118,
+        "wid_dist": 0.09436997850834106,
+        "hwd": 2.5731914867371097,
+        "n_lines": 10,
+        "hyps": [
+          "so the bodyy of this small birl with the",
+          "grine for iomy adceording to maigf hone she",
+          "remaimed a by stery uuntil later thee",
+          "gis exlatest and a tp rbest vrouey atl",
+          "ttee sire uto waf described af baeing",
+          "yhom he worked af a bwwkkseper",
+          "tran that ste was going for a walke but",
+          "carrying a hand bay but she believed she",
+          "rvening at about seven oclocke texling",
+          "lomg brown hair in a bun at the back of"
+        ]
+      },
+      "gen_examples": [
+        [
+          "so the body of this small girl with the",
+          "so the bodyy of this small birl with the"
+        ],
+        [
+          "gone for long according to miss hone she",
+          "grine for iomy adceording to maigf hone she"
+        ],
+        [
+          "remained a mystery until later the",
+          "remaimed a by stery uuntil later thee"
+        ]
+      ]
+    },
+    {
+      "writer": "286",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "f07-002-00"
+      ],
+      "target_ids": [
+        "f07-009-08",
+        "f07-002-06",
+        "f07-006-06",
+        "f07-002-04",
+        "f07-000b-01",
+        "f07-009-09",
+        "f07-002-02",
+        "f07-009-07",
+        "f07-009-04",
+        "f07-002-03"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.23756906077348067,
+        "wid_dist": 0.2078181831909005,
+        "hwd": 3.13542035782304,
+        "n_lines": 10,
+        "hyps": [
+          "dayr the desite o share soxse lhr ing more",
+          "ho ld forbts froo a sdear the wetlawe",
+          "gleams and glit herr of qup datberolaye",
+          "many camturies afo fis sosme cause aor trlldep",
+          "bold us that thevse bas molte ing an",
+          "thrass mere corwerse has always boens there",
+          "the progsess of civilisa tios which",
+          "immsportant fhraes the casmat meeliiogs of",
+          "always boems strang pis mankind the",
+          "borronwed slreight fromr the prelistor i i"
+        ]
+      },
+      "oov": {
+        "cer": 0.23756906077348067,
+        "wid_dist": 0.2078181831909005,
+        "hwd": 3.13542035782304,
+        "n_lines": 10,
+        "hyps": [
+          "dayr the desite o share soxse lhr ing more",
+          "ho ld forbts froo a sdear the wetlawe",
+          "gleams and glit herr of qup datberolaye",
+          "many camturies afo fis sosme cause aor trlldep",
+          "bold us that thevse bas molte ing an",
+          "thrass mere corwerse has always boens there",
+          "the progsess of civilisa tios which",
+          "immsportant fhraes the casmat meeliiogs of",
+          "always boems strang pis mankind the",
+          "borronwed slreight fromr the prelistor i i"
+        ]
+      },
+      "gen_examples": [
+        [
+          "day the desire to share something more",
+          "dayr the desite o share soxse lhr ing more"
+        ],
+        [
+          "hold forth from a spear the welcome",
+          "ho ld forbts froo a sdear the wetlawe"
+        ],
+        [
+          "gleam and glitter of our latterday",
+          "gleams and glit herr of qup datberolaye"
+        ]
+      ]
+    },
+    {
+      "writer": "292",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "f07-088a-07"
+      ],
+      "target_ids": [
+        "f07-081a-01",
+        "f07-081a-00",
+        "f07-084a-00",
+        "f07-076a-09",
+        "f07-081a-08",
+        "f07-092a-04",
+        "f07-092a-08",
+        "f07-088a-04",
+        "f07-092a-00",
+        "f07-076a-04"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.10632183908045977,
+        "wid_dist": 0.2135272908300926,
+        "hwd": 2.044630355840962,
+        "n_lines": 10,
+        "hyps": [
+          "of sord foad and the gusto which they",
+          "the frerch fave an inborn appreziatiom",
+          "the patanfen ig as yruch a national",
+          "science of coskary hoseaves ig",
+          "writers iusic carpases and ottres",
+          "in the edish in which it was served te",
+          "of having tis turbat removed first",
+          "tad a great contempt for animal",
+          "dante sabriel rossetti fad simple tastes",
+          "the rreats with tteir antithesis the"
+        ]
+      },
+      "oov": {
+        "cer": 0.10632183908045977,
+        "wid_dist": 0.2135272908300926,
+        "hwd": 2.044630355840962,
+        "n_lines": 10,
+        "hyps": [
+          "of sord foad and the gusto which they",
+          "the frerch fave an inborn appreziatiom",
+          "the patanfen ig as yruch a national",
+          "science of coskary hoseaves ig",
+          "writers iusic carpases and ottres",
+          "in the edish in which it was served te",
+          "of having tis turbat removed first",
+          "tad a great contempt for animal",
+          "dante sabriel rossetti fad simple tastes",
+          "the rreats with tteir antithesis the"
+        ]
+      },
+      "gen_examples": [
+        [
+          "of good food and the gusto which they",
+          "of sord foad and the gusto which they"
+        ],
+        [
+          "the french have an inborn appreciation",
+          "the frerch fave an inborn appreziatiom"
+        ],
+        [
+          "the potaufeu is as much a national",
+          "the patanfen ig as yruch a national"
+        ]
+      ]
+    },
+    {
+      "writer": "315",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "n02-109-07"
+      ],
+      "target_ids": [
+        "n02-104-06",
+        "r03-053-04",
+        "n02-120-05",
+        "n02-114-03",
+        "n02-109-03",
+        "n02-120-07",
+        "n02-114-04",
+        "r03-053-01",
+        "n02-127-03",
+        "n02-104-01"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.31024930747922436,
+        "wid_dist": 0.2030722750740792,
+        "hwd": 2.604231297158648,
+        "n_lines": 10,
+        "hyps": [
+          "time origissa ll jr arremged sit josn wonlot",
+          "juust aluast yeyregr buf musdoliy slionge even",
+          "w hatt tha egn bring ogfif it ll aodmsif thoat",
+          "your tnowlonee of ofl the agffaiess of the",
+          "what harms conlot passibly have come to",
+          "pret hur spima fenss",
+          "is land it neeatt toal yom that sit joso",
+          "gregr superimmpasitiarm of rens poecta bilitup",
+          "r adoubf it he s about as esye to pusts",
+          "yom fo thimte bsalliv of me sthe turned auwagp"
+        ]
+      },
+      "oov": {
+        "cer": 0.31024930747922436,
+        "wid_dist": 0.2030722750740792,
+        "hwd": 2.604231297158648,
+        "n_lines": 10,
+        "hyps": [
+          "time origissa ll jr arremged sit josn wonlot",
+          "juust aluast yeyregr buf musdoliy slionge even",
+          "w hatt tha egn bring ogfif it ll aodmsif thoat",
+          "your tnowlonee of ofl the agffaiess of the",
+          "what harms conlot passibly have come to",
+          "pret hur spima fenss",
+          "is land it neeatt toal yom that sit joso",
+          "gregr superimmpasitiarm of rens poecta bilitup",
+          "r adoubf it he s about as esye to pusts",
+          "yom fo thimte bsalliv of me sthe turned auwagp"
+        ]
+      },
+      "gen_examples": [
+        [
+          "time originally arranged sir john would",
+          "time origissa ll jr arremged sit josn wonlot"
+        ],
+        [
+          "just dustygrey but muddy slimy even",
+          "juust aluast yeyregr buf musdoliy slionge even"
+        ],
+        [
+          "what they can bring off i ll admit that",
+          "w hatt tha egn bring ogfif it ll aodmsif thoat"
+        ]
+      ]
+    },
+    {
+      "writer": "513",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "m01-121-02"
+      ],
+      "target_ids": [
+        "m01-104-07",
+        "m01-104-04",
+        "m01-121-03",
+        "m01-104-05",
+        "m01-121-05",
+        "m01-121-04",
+        "m01-104-02",
+        "m01-104-03",
+        "m01-104-00",
+        "m01-104-01"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.09418282548476455,
+        "wid_dist": 0.22331675895466918,
+        "hwd": 2.7496549028836124,
+        "n_lines": 10,
+        "hyps": [
+          "longer have any ioonunity",
+          "them put juust what these orders will be",
+          "that they uuse dan as a ecimen",
+          "knons hews because of prior hagpnosis we",
+          "corking put it accurred to slere that",
+          "ting how the thetan usachinations had",
+          "peophe who are protsably folling all ower",
+          "selves in their seal to get their orders",
+          "the thetans he said are presumatly here",
+          "yfake charge ay if were of the sinds of"
+        ]
+      },
+      "oov": {
+        "cer": 0.09418282548476455,
+        "wid_dist": 0.22331675895466918,
+        "hwd": 2.7496549028836124,
+        "n_lines": 10,
+        "hyps": [
+          "longer have any ioonunity",
+          "them put juust what these orders will be",
+          "that they uuse dan as a ecimen",
+          "knons hews because of prior hagpnosis we",
+          "corking put it accurred to slere that",
+          "ting how the thetan usachinations had",
+          "peophe who are protsably folling all ower",
+          "selves in their seal to get their orders",
+          "the thetans he said are presumatly here",
+          "yfake charge ay if were of the sinds of"
+        ]
+      },
+      "gen_examples": [
+        [
+          "longer have any immunity",
+          "longer have any ioonunity"
+        ],
+        [
+          "them out just what these orders will be",
+          "them put juust what these orders will be"
+        ],
+        [
+          "that they use dan as a specimen",
+          "that they uuse dan as a ecimen"
+        ]
+      ]
+    },
+    {
+      "writer": "514",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "m01-110-03"
+      ],
+      "target_ids": [
+        "m01-131-04",
+        "m01-110-10",
+        "m01-110-11",
+        "m01-110-04",
+        "m01-110-01",
+        "m01-110-02",
+        "m01-110-05",
+        "m01-110-00",
+        "m01-131-00",
+        "m01-131-01"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.28994082840236685,
+        "wid_dist": 0.07358804135666763,
+        "hwd": 2.8117696216253107,
+        "n_lines": 10,
+        "hyps": [
+          "of theso prasensae thangp janst sfurad off",
+          "a havant a afue but who knges",
+          "ae maye faro the muclenes aromand",
+          "prommimansce bf maye be that we con",
+          "the bams dioserver sur wen bal ins lapen hance",
+          "thange willl promtlyr geiver ug theror",
+          "move abount poethye frarhar without",
+          "there es be ittte doubt that if the",
+          "when he fime llur bekpned o them o",
+          "gawe the immpressioen of baving degn"
+        ]
+      },
+      "oov": {
+        "cer": 0.28994082840236685,
+        "wid_dist": 0.07358804135666763,
+        "hwd": 2.8117696216253107,
+        "n_lines": 10,
+        "hyps": [
+          "of theso prasensae thangp janst sfurad off",
+          "a havant a afue but who knges",
+          "ae maye faro the muclenes aromand",
+          "prommimansce bf maye be that we con",
+          "the bams dioserver sur wen bal ins lapen hance",
+          "thange willl promtlyr geiver ug theror",
+          "move abount poethye frarhar without",
+          "there es be ittte doubt that if the",
+          "when he fime llur bekpned o them o",
+          "gawe the immpressioen of baving degn"
+        ]
+      },
+      "gen_examples": [
+        [
+          "of their presence they just stared at",
+          "of theso prasensae thangp janst sfurad off"
+        ],
+        [
+          "i havent a clue but who knows",
+          "a havant a afue but who knges"
+        ],
+        [
+          "we may form the nucleus around",
+          "ae maye faro the muclenes aromand"
+        ]
+      ]
+    },
+    {
+      "writer": "542",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "m03-114-07"
+      ],
+      "target_ids": [
+        "m03-110-09",
+        "m03-110-02",
+        "m03-114-00",
+        "m03-114-03",
+        "m03-110-08",
+        "m03-114-01",
+        "m03-110-04",
+        "m03-110-07",
+        "m03-110-06",
+        "m03-114-09"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.1298342541436464,
+        "wid_dist": 0.2370853608909067,
+        "hwd": 1.8253082788879469,
+        "n_lines": 10,
+        "hyps": [
+          "caine tas and mr gilberto wh woulld",
+          "myself yut was it go i allomnd myself",
+          "but alll theee were to the casuaf",
+          "throughtful lut theat was his habit indasd",
+          "to watch mr septiinus yoe clasely mig",
+          "obsevatig i permittecd myself unrufflack",
+          "strange the umelcame the almnost",
+          "a somerutiat vulgor impulse which i",
+          "would be inopportune and with the icher",
+          "far guch protectio as gur presence gr"
+        ]
+      },
+      "oov": {
+        "cer": 0.1298342541436464,
+        "wid_dist": 0.2370853608909067,
+        "hwd": 1.8253082788879469,
+        "n_lines": 10,
+        "hyps": [
+          "caine tas and mr gilberto wh woulld",
+          "myself yut was it go i allomnd myself",
+          "but alll theee were to the casuaf",
+          "throughtful lut theat was his habit indasd",
+          "to watch mr septiinus yoe clasely mig",
+          "obsevatig i permittecd myself unrufflack",
+          "strange the umelcame the almnost",
+          "a somerutiat vulgor impulse which i",
+          "would be inopportune and with the icher",
+          "far guch protectio as gur presence gr"
+        ]
+      },
+      "gen_examples": [
+        [
+          "caine too and mr gilberto who would",
+          "caine tas and mr gilberto wh woulld"
+        ],
+        [
+          "myself but was it so i allowed myself",
+          "myself yut was it go i allomnd myself"
+        ],
+        [
+          "but all three were to the casual",
+          "but alll theee were to the casuaf"
+        ]
+      ]
+    },
+    {
+      "writer": "547",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "m04-131-05"
+      ],
+      "target_ids": [
+        "m04-131-04",
+        "m04-107-10",
+        "m04-138-06",
+        "m04-131-07",
+        "m04-138-08",
+        "m04-138-01",
+        "m04-107-06",
+        "m04-113-07",
+        "m04-123-05",
+        "m04-138-02"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.2815533980582524,
+        "wid_dist": 0.13937050264705186,
+        "hwd": 1.7912543833650243,
+        "n_lines": 10,
+        "hyps": [
+          "hing ath morfygeld thomglut of dar the",
+          "wurnp",
+          "ayoprachuing fastter fastter a tearzig",
+          "about a vetise on twr of ewan rhcomd ehar",
+          "in a masment foklarued byy a great",
+          "anke if the walh fomnd he siteouticnun",
+          "througgles half on hounp agas ghe had",
+          "he had deen no sigm of an accislannt",
+          "enerself p rroper gert kig darke now",
+          "fors chursperatte for singing then the"
+        ]
+      },
+      "oov": {
+        "cer": 0.2815533980582524,
+        "wid_dist": 0.13937050264705186,
+        "hwd": 1.7912543833650243,
+        "n_lines": 10,
+        "hyps": [
+          "hing ath morfygeld thomglut of dar the",
+          "wurnp",
+          "ayoprachuing fastter fastter a tearzig",
+          "about a vetise on twr of ewan rhcomd ehar",
+          "in a masment foklarued byy a great",
+          "anke if the walh fomnd he siteouticnun",
+          "througgles half on hounp agas ghe had",
+          "he had deen no sigm of an accislannt",
+          "enerself p rroper gert kig darke now",
+          "fors chursperatte for singing then the"
+        ]
+      },
+      "gen_examples": [
+        [
+          "his eth morfydd thought of dai the",
+          "hing ath morfygeld thomglut of dar the"
+        ],
+        [
+          "weep",
+          "wurnp"
+        ],
+        [
+          "approaching faster faster a tearing",
+          "ayoprachuing fastter fastter a tearzig"
+        ]
+      ]
+    },
+    {
+      "writer": "552",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "m06-076-05"
+      ],
+      "target_ids": [
+        "m06-091-04",
+        "m06-106-01",
+        "m06-106-05",
+        "m06-091-01",
+        "m06-083-06",
+        "m06-106-09",
+        "m06-067-02",
+        "m06-098-06",
+        "m06-048-04",
+        "m06-106-07"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.07317073170731707,
+        "wid_dist": 0.16376542992690934,
+        "hwd": 1.3797109967722887,
+        "n_lines": 10,
+        "hyps": [
+          "asked what else flor and kilayyo you",
+          "for thase neglinitale events tht sesmed",
+          "with theic wings goon died awray ag the",
+          "be fore she can enjoy lilayyo and her",
+          "you will five armong us and enjory your",
+          "had no slace trerp",
+          "chief captive said suddenly hig second",
+          "everlasting night",
+          "young said the chief captive yau begin",
+          "light gravity became an inereasing"
+        ]
+      },
+      "oov": {
+        "cer": 0.07317073170731707,
+        "wid_dist": 0.16376542992690934,
+        "hwd": 1.3797109967722887,
+        "n_lines": 10,
+        "hyps": [
+          "asked what else flor and kilayyo you",
+          "for thase neglinitale events tht sesmed",
+          "with theic wings goon died awray ag the",
+          "be fore she can enjoy lilayyo and her",
+          "you will five armong us and enjory your",
+          "had no slace trerp",
+          "chief captive said suddenly hig second",
+          "everlasting night",
+          "young said the chief captive yau begin",
+          "light gravity became an inereasing"
+        ]
+      },
+      "gen_examples": [
+        [
+          "asked what else flor and lilyyo you",
+          "asked what else flor and kilayyo you"
+        ],
+        [
+          "for those negligible events that seemed",
+          "for thase neglinitale events tht sesmed"
+        ],
+        [
+          "with their wings soon died away as the",
+          "with theic wings goon died awray ag the"
+        ]
+      ]
+    },
+    {
+      "writer": "553",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "n01-009-05"
+      ],
+      "target_ids": [
+        "n01-000-02",
+        "n01-009-06",
+        "n01-009-04",
+        "n01-009-02",
+        "n01-000-03",
+        "n01-009-08",
+        "n01-000-01",
+        "n01-009-03",
+        "n01-000-04",
+        "n01-000-05"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.2403560830860534,
+        "wid_dist": 0.4119890362601252,
+        "hwd": 2.207110242097885,
+        "n_lines": 10,
+        "hyps": [
+          "ishicth must oaecessarikey be sulordinatedl",
+          "cunexrees fful hife had he come achors a",
+          "arranging a eyper pardyy hen the raanyg",
+          "eversinng and shall loot foreared fo",
+          "career aow he realiset thut he was",
+          "efffiicienst",
+          "been tio climed fo regared isoan as",
+          "bostts at rsitanigest they msight have been",
+          "sus ous hi but geaffterys as melt to a",
+          "wihos he had neves met and os wihom apter"
+        ]
+      },
+      "oov": {
+        "cer": 0.2403560830860534,
+        "wid_dist": 0.4119890362601252,
+        "hwd": 2.207110242097885,
+        "n_lines": 10,
+        "hyps": [
+          "ishicth must oaecessarikey be sulordinatedl",
+          "cunexrees fful hife had he come achors a",
+          "arranging a eyper pardyy hen the raanyg",
+          "eversinng and shall loot foreared fo",
+          "career aow he realiset thut he was",
+          "efffiicienst",
+          "been tio climed fo regared isoan as",
+          "bostts at rsitanigest they msight have been",
+          "sus ous hi but geaffterys as melt to a",
+          "wihos he had neves met and os wihom apter"
+        ]
+      },
+      "gen_examples": [
+        [
+          "which must necessarily be subordinated",
+          "ishicth must oaecessarikey be sulordinatedl"
+        ],
+        [
+          "uneventful life had he come across a",
+          "cunexrees fful hife had he come achors a"
+        ],
+        [
+          "arranging a supper party then she rang",
+          "arranging a eyper pardyy hen the raanyg"
+        ]
+      ]
+    },
+    {
+      "writer": "557",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "n01-052-05"
+      ],
+      "target_ids": [
+        "n01-052-02",
+        "n01-052-11",
+        "n01-052-12",
+        "n01-052-04",
+        "n01-052-08",
+        "n01-052-07",
+        "n01-052-09",
+        "n01-052-06",
+        "n01-052-10",
+        "n01-052-03"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.08469945355191257,
+        "wid_dist": 0.11885546295119398,
+        "hwd": 2.5682481045408414,
+        "n_lines": 10,
+        "hyps": [
+          "he was able to trace the course of the",
+          "of the journey fack t the place where",
+          "iundicatiom pointed ty pre being held",
+          "along whict he had motored fo",
+          "bny speciah helicopter from the horte",
+          "con feremce in bruce dentons office been",
+          "porade ty boscombe dowin shept for six",
+          "he had flowin to eingland at tended the",
+          "refreshiing haury and had hows comphetecd",
+          "thaought he could recogmiise the route of"
+        ]
+      },
+      "oov": {
+        "cer": 0.08469945355191257,
+        "wid_dist": 0.11885546295119398,
+        "hwd": 2.5682481045408414,
+        "n_lines": 10,
+        "hyps": [
+          "he was able to trace the course of the",
+          "of the journey fack t the place where",
+          "iundicatiom pointed ty pre being held",
+          "along whict he had motored fo",
+          "bny speciah helicopter from the horte",
+          "con feremce in bruce dentons office been",
+          "porade ty boscombe dowin shept for six",
+          "he had flowin to eingland at tended the",
+          "refreshiing haury and had hows comphetecd",
+          "thaought he could recogmiise the route of"
+        ]
+      },
+      "gen_examples": [
+        [
+          "he was able to trace the course of the",
+          "he was able to trace the course of the"
+        ],
+        [
+          "of the journey back to the place where",
+          "of the journey fack t the place where"
+        ],
+        [
+          "indication pointed to eve being held",
+          "iundicatiom pointed ty pre being held"
+        ]
+      ]
+    },
+    {
+      "writer": "561",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "n02-028-05"
+      ],
+      "target_ids": [
+        "n02-049-03",
+        "n02-049-05",
+        "n02-028-04",
+        "n02-028-02",
+        "n02-049-04",
+        "n02-028-08",
+        "n02-049-01",
+        "n02-028-09",
+        "n02-028-03",
+        "n02-028-01"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.14153846153846153,
+        "wid_dist": 0.6682767919906887,
+        "hwd": 3.5801122065339723,
+        "n_lines": 10,
+        "hyps": [
+          "rok as though if was only what you",
+          "and tnis ppals swrn",
+          "soured culd water on the prsject",
+          "of tnis gurceists fut siers remained alorof",
+          "as though j dictnt care a hoot about",
+          "earned greattmnity to tig stive virlage af",
+          "scarket with annoyance hou i happened to",
+          "sarth of the island",
+          "sugges hed having a second saarty the",
+          "express their ahisguust at six jotns"
+        ]
+      },
+      "oov": {
+        "cer": 0.14153846153846153,
+        "wid_dist": 0.6682767919906887,
+        "hwd": 3.5801122065339723,
+        "n_lines": 10,
+        "hyps": [
+          "rok as though if was only what you",
+          "and tnis ppals swrn",
+          "soured culd water on the prsject",
+          "of tnis gurceists fut siers remained alorof",
+          "as though j dictnt care a hoot about",
+          "earned greattmnity to tig stive virlage af",
+          "scarket with annoyance hou i happened to",
+          "sarth of the island",
+          "sugges hed having a second saarty the",
+          "express their ahisguust at six jotns"
+        ]
+      },
+      "gen_examples": [
+        [
+          "look as though it was only what you",
+          "rok as though if was only what you"
+        ],
+        [
+          "and his pals down",
+          "and tnis ppals swrn"
+        ],
+        [
+          "poured cold water on the project",
+          "soured culd water on the prsject"
+        ]
+      ]
+    },
+    {
+      "writer": "577",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "n03-103-09"
+      ],
+      "target_ids": [
+        "n03-103-06",
+        "n03-103-02",
+        "n03-103-07",
+        "n03-097-00",
+        "n03-103-05",
+        "n03-103-01",
+        "n03-103-08",
+        "n03-103-03",
+        "n03-097-01",
+        "n03-097-07"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.18584070796460178,
+        "wid_dist": 0.15507240610205708,
+        "hwd": 1.528189901744943,
+        "n_lines": 10,
+        "hyps": [
+          "of wet cauras bill clearet the",
+          "shost the csaft in under the outer",
+          "cormes of the pier tay inchas and",
+          "lry god the juchge eriet put the bony",
+          "gare timme dropping the sunall jleeat",
+          "ay though kiy jon would cunctually",
+          "withe the tillar sstile loucd oves brought",
+          "eud of the llarf but tan pressiing",
+          "in going to tr to lsake o ronding ore the",
+          "stany rorge fostened bill imade the"
+        ]
+      },
+      "oov": {
+        "cer": 0.18584070796460178,
+        "wid_dist": 0.15507240610205708,
+        "hwd": 1.528189901744943,
+        "n_lines": 10,
+        "hyps": [
+          "of wet cauras bill clearet the",
+          "shost the csaft in under the outer",
+          "cormes of the pier tay inchas and",
+          "lry god the juchge eriet put the bony",
+          "gare timme dropping the sunall jleeat",
+          "ay though kiy jon would cunctually",
+          "withe the tillar sstile loucd oves brought",
+          "eud of the llarf but tan pressiing",
+          "in going to tr to lsake o ronding ore the",
+          "stany rorge fostened bill imade the"
+        ]
+      },
+      "gen_examples": [
+        [
+          "of wet canvas bill cleared the",
+          "of wet cauras bill clearet the"
+        ],
+        [
+          "shoot the craft in under the outer",
+          "shost the csaft in under the outer"
+        ],
+        [
+          "corner of the pier by inches and",
+          "cormes of the pier tay inchas and"
+        ]
+      ]
+    },
+    {
+      "writer": "594",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "p02-008-06"
+      ],
+      "target_ids": [
+        "p02-008-03",
+        "p02-008-02",
+        "p02-008-05",
+        "p02-008-08",
+        "p02-008-10",
+        "p02-008-01",
+        "p02-008-04",
+        "p02-008-09",
+        "p02-008-00",
+        "p02-008-07"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.2636986301369863,
+        "wid_dist": 0.42280031207452407,
+        "hwd": 1.4989706685062454,
+        "n_lines": 10,
+        "hyps": [
+          "gavios the hat heff fer thr",
+          "the excitemsent of mueeting",
+          "went apuerictekyy buct to etch sthens",
+          "he wwas swritinng somuamsing jing buas",
+          "of despair gay kpew fhut of cqurse",
+          "sflak anot thren found sfhut jing",
+          "elerses oy the eramda she",
+          "pscke cok wifth a wsich feeling",
+          "eay wen out to the siaitring",
+          "of the plame wifh him were takling"
+        ]
+      },
+      "oov": {
+        "cer": 0.2636986301369863,
+        "wid_dist": 0.42280031207452407,
+        "hwd": 1.4989706685062454,
+        "n_lines": 10,
+        "hyps": [
+          "gavios the hat heff fer thr",
+          "the excitemsent of mueeting",
+          "went apuerictekyy buct to etch sthens",
+          "he wwas swritinng somuamsing jing buas",
+          "of despair gay kpew fhut of cqurse",
+          "sflak anot thren found sfhut jing",
+          "elerses oy the eramda she",
+          "pscke cok wifth a wsich feeling",
+          "eay wen out to the siaitring",
+          "of the plame wifh him were takling"
+        ]
+      },
+      "gen_examples": [
+        [
+          "gavin she had left her sun",
+          "gavios the hat heff fer thr"
+        ],
+        [
+          "the excitement of meeting",
+          "the excitemsent of mueeting"
+        ],
+        [
+          "went quickly back to fetch them",
+          "went apuerictekyy buct to etch sthens"
+        ]
+      ]
+    },
+    {
+      "writer": "598",
+      "K": 1,
+      "n_targets": 10,
+      "ref_ids": [
+        "p02-069-02"
+      ],
+      "target_ids": [
+        "p02-090-01",
+        "p02-069-05",
+        "p02-090-08",
+        "p02-069-07",
+        "p02-069-06",
+        "p02-090-07",
+        "p02-069-09",
+        "p02-090-04",
+        "p02-069-00",
+        "p02-090-03"
+      ],
+      "oov_flags": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "n_failed": 0,
+      "gen_errors": [],
+      "all": {
+        "cer": 0.2727272727272727,
+        "wid_dist": 0.2143744618825204,
+        "hwd": 1.6534138158862104,
+        "n_lines": 10,
+        "hyps": [
+          "as csay alrew ont a eleir and ssot",
+          "mailgyan rexromtreted thery want o be",
+          "felt retched bexpand sopls",
+          "eaf aloy mhif thery are packed",
+          "aloke i bse bowhad a sfatle at the",
+          "hat lary had fimen hey whike the",
+          "bant find a toaubhle for two",
+          "any thsing gay sfolf herself alesperantely",
+          "gay a birttbe puzzteed wentd hsveugt",
+          "sicasome o o the floor if deusat haan"
+        ]
+      },
+      "oov": {
+        "cer": 0.2727272727272727,
+        "wid_dist": 0.2143744618825204,
+        "hwd": 1.6534138158862104,
+        "n_lines": 10,
+        "hyps": [
+          "as csay alrew ont a eleir and ssot",
+          "mailgyan rexromtreted thery want o be",
+          "felt retched bexpand sopls",
+          "eaf aloy mhif thery are packed",
+          "aloke i bse bowhad a sfatle at the",
+          "hat lary had fimen hey whike the",
+          "bant find a toaubhle for two",
+          "any thsing gay sfolf herself alesperantely",
+          "gay a birttbe puzzteed wentd hsveugt",
+          "sicasome o o the floor if deusat haan"
+        ]
+      },
+      "gen_examples": [
+        [
+          "as gay drew out a chair and sat",
+          "as csay alrew ont a eleir and ssot"
+        ],
+        [
+          "lilyan remonstrated they want to be",
+          "mailgyan rexromtreted thery want o be"
+        ],
+        [
+          "felt wretched beyond words",
+          "felt retched bexpand sopls"
+        ]
+      ]
+    }
+  ],
+  "skipped_writers": [],
+  "writer_errors": {},
+  "target_coverage": {
+    "writers_requested": 20,
+    "writers_scored": 20,
+    "writers_not_scored": [],
+    "targets_requested": 200,
+    "targets_scored": 200
+  },
+  "coverage": {
+    "dropped_chars_not_in_vatr_alphabet": {}
+  },
+  "note": "real row = half of each writer's held-out real lines scored against the other half"
+}
