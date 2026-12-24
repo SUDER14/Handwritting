@@ -39,8 +39,8 @@ def test_upload_mode_without_a_file_warns_instead_of_crashing():
 def test_demo_writer_baseline_generation_end_to_end_shows_scores():
     """Full path on the IAM demo data: generate with the baseline and score with the frozen instruments."""
     from src.utils.config import resolve_path
-    if not resolve_path("data/iam").exists() or not any(resolve_path("data/iam").iterdir()):
-        pytest.skip("data/iam not materialised on this machine")
+    if not resolve_path("data/iam/ascii/forms.txt").exists() or not resolve_path("data/iam/ascii/lines.txt").exists():
+        pytest.skip("data/iam/ascii/{forms,lines}.txt not materialised on this machine")
     at = AppTest.from_file(APP, default_timeout=600).run()
     at.radio(key="backend").set_value("baseline")
     at.text_input(key="text").set_value("the quick fox")

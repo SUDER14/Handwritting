@@ -47,7 +47,15 @@ def build_fake_colab_output(dest: Path, writers: list[str]) -> None:
 def setup(tmp_path):
     res = tmp_path / "results"
     res.mkdir()
-    shutil.copy2(ROOT / "results" / "protocol_table.csv", res / "protocol_table.csv")
+    dst_csv = res / "protocol_table.csv"
+    with (ROOT / "results" / "protocol_table.csv").open(newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        fieldnames = reader.fieldnames
+        rows = [r for r in reader if r["backend"] != "vatr"]
+    with dst_csv.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
     real = sorted(ROOT.glob("results/*_protocol_real_K1"))
     assert real, "needs the committed real-row run dirs"
     for d in ROOT.glob("results/*_protocol_real_K*"):
@@ -55,7 +63,7 @@ def setup(tmp_path):
     writers = [w["writer"] for w in json.loads((real[0] / "metrics.json").read_text())["writers"]]
     colab = tmp_path / "colab"
     build_fake_colab_output(colab, writers)
-    return res / "protocol_table.csv", colab
+    return dst_csv, colab
 
 
 def run(table, colab, **kw):

@@ -19,6 +19,8 @@ needs_vatr = pytest.mark.skipif(not CKPT.exists(), reason="released VATr checkpo
 
 
 def test_script_defines_no_load_checkpoint_after_patch():
+    if not (VATR / "generate_fakes.py").exists():
+        pytest.skip("third_party/VATr/generate_fakes.py not present")
     code, ns = vr.patched_generate_fakes_code()
     tree = ast.parse((VATR / "generate_fakes.py").read_text(encoding="utf-8"))
     assert any(isinstance(n, ast.FunctionDef) and n.name == "load_checkpoint" for n in tree.body)  # original has it

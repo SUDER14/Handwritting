@@ -142,3 +142,6 @@ docs/           architecture, methodology, iam_setup, gate3_audit, metric_agreem
 notebooks/      colab_train.ipynb (GPU runs: training, VATr reproduction, VATr protocol rows)
 ROADMAP.md / ROADMAP_STATE.md / PROJECT_STATUS.md / FINAL_REPORT.md
 ```
+## Visual Comparison (Unseen Test Writer 172, K=1)
+
+![One-shot handwriting comparison: Reference vs Baseline vs Glyph-VAE vs VATr](docs/showcase_comparison.png)
